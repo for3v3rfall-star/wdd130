@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freeman Foster - Profile Page</title>
+    <link type="text/css" rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <div id="header-wrapper">
+    <header>
+
+        <nav>
+            <a href="../index.html">
+                <img src="../images/profile_logo.png" alt="logo"  id="logo">
+            </a>
+            <a href="../index.html">Home</a>
+            <a href="../wwr/index.html">WWR</a>
+            <a href="ice.html">ICE</a>
+            <a href="../about_me.html">About Me</a>
+        </nav>
+    </header>
+    </div>
+    <div id="content">
+        <a href="apostle_spotlight/apostles.html">
+        <div class="showcase">
+            <img class="showcase_img" src="apostle_spotlight/ApostleSpotlight_Design.png" alt="Apostle spotlight preview">
+            <h3>Apostle Spotlight</h3>
+            <p>In this excersize, we practiced positioning items, formating images propperly, and setting images as different aspects on a page.
+                While not particularly groundbreaking, this excersize posed some bumps that had to be overcome, including things such as setting the border radius of the image rather than the parent item and making a rectangular image square.
+            </p>
+        </div>
+        </a>
+        <a href="fathersday/index.html">
+        <div class="showcase">
+            <img class="showcase_img2" src="fathersday/images/fathersday.png" alt="Father and son watching the sunset">
+            <h3>Fathers Day Page</h3>
+            <p>For this excersize, we were asked to take an already prexisting HTML file and, without editing the HTML file, use CSS to style it however we liked.
+                I tried to have necktie-esque shapes for the background of each header, but I was only able to get one to roughly work the way I wanted to in the time we had.
+            </p>
+        </div>
+        </a>
+        <a href="grid_flags/flags.html">
+        <div class="showcase">
+            <img class="showcase_img" src="grid_flags/grid-flag-preview.png" alt="Grid flag preview">
+            <h3>Grid Flags</h3>
+            <p>This excersize was a test on how well we could use the grid. It wasn't too difficult, but was a good practice.</p>
+        </div>
+        </a>
+        <a href="positioning/positioning.html">
+        <div class="showcase">
+            <img class="showcase_img2" src="positioning/images/example6.png" alt="Grid positioning preview">
+            <h3>Grid Positioning Practice</h3>
+            <p>This was another excersize using columns and rows, but in this excersize we also needed to use z positioning. 
+                There were several different excersizes, and they all presented different challanges. 
+            </p>
+        </div>
+        </a>
+        <!--  <div class="showcase">
+            <img class="showcase_img">
+            <h3></h3>
+            <p></p>
+        </div>
+        <div class="showcase">
+            <img class="showcase_img2">
+            <h3></h3>
+            <p></p>
+        </div>
+    </div> -->
+    <footer>
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="blank">suspisious link</a>
+        <p>Want to contact me?</p>
+        <p>Email: for3v3rfall@gmail.com</p>
+    </footer>
+        <script>
+  const header = document.querySelector('header');
+
+  window.addEventListener('scroll', () => {
+    // If the user has scrolled down more than 50 pixels, switch to row
+    if (window.scrollY > 50) {
+      header.classList.add('is-sticky');
+    } else {
+      header.classList.remove('is-sticky');
+    }
+  });
+</script>
+</body>
+</html>

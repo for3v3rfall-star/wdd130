@@ -1,0 +1,435 @@
+/* Add your CSS here to style your father's day page */
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Source+Sans+3:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(
+            135deg,
+            #111827,
+            #1f2937,
+            #111827
+        );
+    color: #f3f4f6;
+    font-family: 'Source Sans 3', sans-serif;
+    overflow-x: hidden;
+    position: relative;
+    min-height: 100vh;
+}
+
+/* =========================
+   SIDE NECKTIES
+========================= */
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    top: -900px;
+    width: 120px;
+    height: 1800px;
+    z-index: 0;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #7f1d1d 0px,
+            #7f1d1d 20px,
+            #991b1b 20px,
+            #991b1b 40px
+        );
+
+    clip-path: polygon(
+        35% 0%,
+        65% 0%,
+        80% 85%,
+        50% 100%,
+        20% 85%
+    );
+
+    opacity: 0.9;
+
+    animation: unrollTie 2.5s ease-out forwards;
+
+    box-shadow:
+        0 0 30px rgba(0,0,0,0.5),
+        inset 0 0 15px rgba(255,255,255,0.1);
+}
+
+body::before {
+    left: 20px;
+}
+
+body::after {
+    right: 20px;
+
+    background:
+        repeating-linear-gradient(
+            -45deg,
+            #1d4ed8 0px,
+            #1d4ed8 20px,
+            #2563eb 20px,
+            #2563eb 40px
+        );
+}
+
+/* Scroll-linked unrolling illusion */
+@keyframes unrollTie {
+    from {
+        transform: translateY(-1200px) rotate(2deg);
+    }
+
+    to {
+        transform: translateY(0px) rotate(0deg);
+    }
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+#wrapper {
+    position: relative;
+    z-index: 2;
+
+    width: min(900px, 90%);
+    margin: 60px auto;
+    padding: 40px;
+
+    background: rgba(17, 24, 39, 0.88);
+
+    border: 3px solid rgba(255,255,255,0.08);
+
+    border-radius: 24px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.45),
+        inset 0 0 20px rgba(255,255,255,0.03);
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+nav li {
+    background: linear-gradient(
+        145deg,
+        #991b1b,
+        #7f1d1d
+    );
+
+    padding: 12px 22px;
+
+    border-radius: 999px;
+
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+nav li:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   MAIN HEADER
+========================= */
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    text-align: center;
+
+    margin-bottom: 2rem;
+
+    color: #facc15;
+
+    text-shadow:
+        0 0 10px rgba(250,204,21,0.5),
+        0 0 20px rgba(250,204,21,0.2);
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+
+    margin: 0 auto 3rem auto;
+
+    border-radius: 20px;
+
+    border: 4px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.45);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    position: relative;
+
+    margin-bottom: 3rem;
+
+    padding:
+        2rem
+        2rem
+        2rem
+        8rem;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.03),
+            rgba(255,255,255,0.01)
+        );
+
+    border-left: 6px solid #facc15;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 30px rgba(0,0,0,0.35);
+}
+
+/* =========================
+   FULL TIE HEADERS
+========================= */
+
+h2 {
+    position: relative;
+
+    display: block;
+
+    width: fit-content;
+    min-width: 320px;
+
+    padding:
+        2rem
+        3rem;
+
+    margin-bottom: 1.5rem;
+
+    font-size: 2rem;
+    letter-spacing: 1px;
+
+    color: white;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.35);
+
+    isolation: isolate;
+}
+
+/* Shared tie background */
+h2::before {
+    content: "";
+
+    position: absolute;
+
+    inset: -120%;
+
+    z-index: -1;
+
+    transform:
+        rotate(35deg)
+        scale(1.8);
+
+    clip-path: polygon(
+        42% 0%,
+        58% 0%,
+        70% 78%,
+        50% 100%,
+        30% 78%
+    );
+
+    opacity: 0.95;
+
+    filter:
+        drop-shadow(0 0 20px rgba(0,0,0,0.45));
+}
+
+/* Extra glossy overlay */
+h2::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.18),
+            rgba(255,255,255,0.02) 40%,
+            rgba(0,0,0,0.2)
+        );
+
+    pointer-events: none;
+}
+
+/* =========================
+   FOOD TIE
+========================= */
+
+section:nth-of-type(1) h2::before {
+    background-image: url("../images/bacon.jpg")
+}
+s
+section:nth-of-type(1):hover h2::before {
+    animation:meatCycle 1s steps(3) infinite;
+}
+@keyframes meatCycle {
+    30% {background-image: url("../images/bacon.jpg")}
+    66% {background-image: url("../images/steak.jpg")}
+    100% {background-image: url("../images/pork.jpg")}
+
+}
+/* =========================
+   FAMILY TIE
+========================= */
+
+section:nth-of-type(2) h2::before {
+    background:
+        repeating-linear-gradient(
+            -45deg,
+            #7c3aed 0px,
+            #7c3aed 18px,
+            #a855f7 18px,
+            #a855f7 36px,
+            #ec4899 36px,
+            #ec4899 54px
+        );
+}
+
+/* =========================
+   FUN TIE
+========================= */
+
+section:nth-of-type(3) h2::before {
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #2563eb 0px,
+            #2563eb 18px,
+            #06b6d4 18px,
+            #06b6d4 36px,
+            #38bdf8 36px,
+            #38bdf8 54px
+        );
+}
+
+
+/* =========================
+   SECTION HEADERS
+========================= */
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #facc15;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   PARAGRAPHS
+========================= */
+
+p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+    color: #d1d5db;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    margin-top: 2rem;
+    padding-top: 2rem;
+
+    border-top: 1px solid rgba(255,255,255,0.08);
+
+    color: #9ca3af;
+
+    letter-spacing: 1px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    body::before,
+    body::after {
+        display: none;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    section {
+        padding: 2rem;
+    }
+
+    section h2::before {
+        position: relative;
+        display: block;
+        margin-bottom: 1rem;
+        left: 0;
+        top: 0;
+    }
+}

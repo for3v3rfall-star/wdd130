@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freeman Foster - Profile Page</title>
+    <link type="text/css" rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <div id="header-wrapper">
+    <header>
+
+        <nav>
+            <a href="index.html">
+                <img src="images/profile_logo.png" alt="logo" id="logo">
+            </a>
+            <a href="index.html">Home</a>
+            <a href="wwr/index.html">WWR</a>
+            <a href="ice/ice.html">ICE</a>
+            <a href="about_me.html">About Me</a>
+        </nav>
+    </header>
+    </div>
+    <div id="content">
+    <div id=hero>
+        <img src="images/its_me.jpg" alt="there will be something here eventually." id="hero">
+    </div>
+    <div id="main">
+        <div class="showcase">
+            <a href="wwr/index.html">
+            <img src="wwr/image/Rapids_logo.png" alt="White Water Rafting sight" id="wwr_logo">
+            <div>
+                <h3 class="showcase_headers">White Water Rafting</h3>
+                <p class="showcase_ps">More or less my tutorial on how to create a webpage, this is the first one I ever made. While not particularly complex, it helped me learn the basics of HTML and CSS.</p>
+            </a>
+            </div>
+        </div>
+        <div class="showcase">
+            <a href="ice/ice.html">
+            <img src="images/checkmark.jpg" alt="checkmark page" id="ice_logo">
+            <div>
+                <h3 class="showcase_headers">In Class Assignments</h3>
+                <p class="showcase_ps">These are all the in class projects that I worked on in my Web Design and Development class. There was a range of different assignments, including simple things like a portfolio card and more complex assignments, such as writing a CSS file without editing the HTML file. These assignments were important to my learning in this class because they did not tell me how to acomplish them, so I had to use the skills the class taught me to finish them.</p>
+            </a>
+            </div>
+        </div>
+        <div class="showcase">
+            <a href="about_me.html">
+            <img src="images/corndog_cooking.jpeg" alt="Corndog roasting on an open fire" id="about_me_logo">
+            <div>
+                <h3 class="showcase_headers">About Me</h3>
+                <p class="showcase_ps">If you're interested, here's a page about yours truely. </p>
+            </a>
+            </div>
+        </div>
+    </div>
+    </div>
+    <footer>
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="blank">suspisious link</a>
+        <p>Want to contact me?</p>
+        <p>Email: for3v3rfall@gmail.com</p>
+    </footer>
+    <script>
+  const header = document.querySelector('header');
+
+  window.addEventListener('scroll', () => {
+    // If the user has scrolled down more than 50 pixels, switch to row
+    if (window.scrollY > 50) {
+      header.classList.add('is-sticky');
+    } else {
+      header.classList.remove('is-sticky');
+    }
+  });
+</script>
+</body>
+</html>

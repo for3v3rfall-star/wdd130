@@ -1,0 +1,133 @@
+body {
+    text-align: center;
+    margin: 0 auto;
+    max-width: 1000px;
+    background-color: #0f1e67;
+}
+
+#content {
+    background-color: #ededf1;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#logo {
+    width: 50px;
+    border-radius: 50%;
+}
+
+#header-wrapper {
+    position:sticky;
+    top:0;
+    z-index:100;
+    min-height: 110px;
+}
+header {
+    background-color: #0c8a9d;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    transition: 1s;
+    box-sizing: border-box;
+    font-family:fantasy;
+    padding: 10px 20px;
+    
+}
+
+header.is-sticky {
+    flex-direction: row;
+    padding: 0px 0px;
+}
+
+header.is-sticky nav a:hover {
+    background-color:#a01414;
+    border-radius: 0%;
+}
+
+a{
+    text-decoration:none;
+    color:black;
+}
+nav {
+    text-align:center;
+    display:flex;
+    justify-content:space-around;
+    align-items: stretch;
+    width: 700px;
+    margin: 0 auto;
+}
+nav a{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration: none;
+    padding:10px;
+    width:100%;
+    color:#ededf1;
+}
+
+nav a:hover{
+    background-color:#a01414;
+    border-radius: 50%;
+    text-shadow: #7d706c 2px 2px;
+    transition: .5s;
+}
+
+
+#hero {
+    width: 100%;
+    margin-top: -100px;
+}
+
+.showcase {
+    border-style: solid;
+    border-color:#7d706c;
+    width: 95%;
+    margin: 10px auto;
+    min-height: 200px;
+}
+
+.showcase:hover {
+    scale: 1.1;
+    background-color:#ededf1;
+    
+    transition: .5s;
+    opacity: 85%;
+}
+#wwr_logo{
+    width: 200px;
+    float: left;
+
+}
+
+#ice_logo {
+    width: 200px;
+    float: left;
+}
+#about_me_logo {
+    width: 200px;
+    float: left;
+}
+
+.showcase_img {
+    width: 200px;
+    float: left;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.showcase_img2 {
+    width: 200px;
+    float: right;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: top;
+}
+
+#about-me-ps{
+    width: 95%;
+    margin: 0 auto;
+}
+footer{
+    background-color:#0c8a9d;
+    margin:0 auto;
+}
