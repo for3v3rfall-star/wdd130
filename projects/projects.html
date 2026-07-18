@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freeman Foster - Profile Page</title>
+    <link type="text/css" rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <div id="header-wrapper">
+    <header>
+
+        <nav>
+            <a href="../index.html">
+                <img src="../images/profile_logo.jpg" alt="logo"  id="logo">
+            </a>
+            <a href="../index.html">Home</a>
+            <a href="../wwr/index.html">WWR</a>
+            <a href="../ice/ice.html">ICE</a>
+            <a href="../about_me.html">About Me</a>
+            <a>Projects</a>
+        </nav>
+    </header>
+    </div>
+    <div id="content">
+        <a href="https://for3v3rfall-star.github.io/wdd130-mcmaster/index.html" target="blank">
+        <div class="showcase">
+            <img class="showcase_img" src="images/skyrim_dragon.jpg" alt="Skyrim main character fights a dragon">
+            <h3>Bethesda Studios Fan Page</h3>
+            <p>This is the site that I was the lead developer for. McMaster was a wonderful consultant, providing wireframes that simply set out what he wanted the pages to look like, and what content he wanted on the page. All images were provided, and there was no difficulties in completing his site.
+            </p>
+        </div>
+        </a>
+
+        <a href="https://lcstradling-boop.github.io/wdd130-figueroa/estate.html">
+        <div class="showcase">
+            <img class="showcase_img2" src="images/estate-view.jpg" alt="A modern-style house at the estates">
+            <h3>Dream Home Estates</h3>
+            <p>This was probably the project that gave me the most trouble, simply because the consultant didn't provide any content to start. In the end, though, it worked out, and the website was finished on time.
+            </p>
+        </div>
+        </a>
+
+        <a href="https://lindsey711235.github.io/wdd130-applehans/pagef.html">
+        <div class="showcase">
+            <img class="showcase_img" src="images/complimentary-color-wheel.jpg" alt="Color wheel with arrows pointing to complimentary colors">
+            <h3>Hue Lock</h3>
+            <p>I was a junior developer for this site. I worked on the Harmony Guide page. It was pretty straightforward, though I did use google for all the color wheels. Overall, it wasn't too bad working on this page.
+            </p>
+        </div>
+        </a>
+    </div>
+<footer>
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="blank">suspisious link</a>
+        <p>Want to contact me?</p>
+        <p>Email: for3v3rfall@gmail.com</p>
+    </footer>
+        <script>
+  const header = document.querySelector('header');
+
+  window.addEventListener('scroll', () => {
+    // If the user has scrolled down more than 50 pixels, switch to row
+    if (window.scrollY > 50) {
+      header.classList.add('is-sticky');
+    } else {
+      header.classList.remove('is-sticky');
+    }
+  });
+</script>
+</body>
+</html>
